@@ -1,0 +1,8 @@
+__pycache__/
+*.pyc
+.DS_Store
+.env
+venv/
+data/       # 假设你的数据集放在这里
+*.pt        # 忽略模型权重文件
+*.pth
