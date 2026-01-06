@@ -6,7 +6,7 @@ from google.genai import types
 # 配置区域
 # ==========================================
 # 请将您的 Gemini API Key 填入下方引号中
-API_KEY = "AIzaSyAldud7TjjZ3tVwETbam31MNbX382YL3mc" 
+API_KEY = "" 
 
 # 如果您设置了环境变量 GEMINI_API_KEY，则优先使用环境变量
 if os.environ.get("GEMINI_API_KEY"):
